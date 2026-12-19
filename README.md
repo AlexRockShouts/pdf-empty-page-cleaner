@@ -99,4 +99,4 @@ No network access, no telemetry, no temporary uploads. PDFs are read and written
 
 ## License
 
-MIT - see [LICENSE](LICENSE).
+[MITNC-1.0](https://github.com/the-shop/mitnc) (`LicenseRef-MITNC-1.0`) — see [LICENSE](LICENSE).
